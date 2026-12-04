@@ -17,7 +17,7 @@
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-### 🌐 Acesse o site publicado: **[portfolio-hermont.vercel.app](https://portfolio-hermont.vercel.app/)**
+### 🌐 Acesse o site publicado: **[hermont.dev](https://hermont.dev/)**
 
 > 🟢 **Concluído:** Lab01S01 — Planejamento, prototipação e esqueleto das telas.
 > 🟢 **Concluído:** Lab01S02 — Implementação das funcionalidades principais (conteúdo real, temas, i18n PT/EN, formulário de contato, currículo em PDF, responsividade).
@@ -289,9 +289,10 @@ VITE_EMAILJS_PUBLIC_KEY=sua-public-key
 ## 🚀 Deploy
 
 O site está hospedado na **[Vercel](https://vercel.com/)**, com publicação
-automática a cada atualização enviada para a branch principal do repositório no GitHub.
+automática a cada atualização enviada para a branch principal do repositório no GitHub,
+e servido em um **domínio personalizado**.
 
-- 🌐 **Site publicado:** <https://portfolio-hermont.vercel.app/>
+- 🌐 **Site publicado:** <https://hermont.dev/>
 
 > [!NOTE]
 > O formulário de contato usa o **EmailJS**. Para o envio funcionar em produção,
@@ -305,7 +306,7 @@ automática a cada atualização enviada para a branch principal do repositório
 
 O portfólio está no ar e pode ser navegado diretamente:
 
-- 🌐 **Site publicado:** <https://portfolio-hermont.vercel.app/>
+- 🌐 **Site publicado:** <https://hermont.dev/>
 
 > [!NOTE]
 > Um GIF demonstrando o site em funcionamento poderá ser adicionado aqui como
